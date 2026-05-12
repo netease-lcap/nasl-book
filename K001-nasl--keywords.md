@@ -1,0 +1,4 @@
+## NASL 关键字
+
+  - NASL 关键字：app,apps,mod,mods,module,modules,entity,entities,struct,structure,structures,enum,enums,logic,logics,interface,interfaces,view,views,process,processes,role,roles,theme,config,configuration,dep,deps,dependency,dependencies,ext,exts,extension,extensions,com,coms,component,components,viewComponent,viewComponents,processComponent,processComponents,constant,constants,return,returns,variable,variables,case,cases,element,elements,rule,rules,attr,attrs,event,events,slot,slots,method,methods,connector,nasl,core,collection,interface,ui,util,browser,validation,process,annotation,database,dataSource,dataSet,pc,h5,event,logging,i18n,debug,debugger,inspect,auth,experimental,fs,file,path,math,object,system,boolean,string,integer,decimal,date,time,datetime,length,list,map
+  - 注意不要叫：length,process,list,map 等词;
